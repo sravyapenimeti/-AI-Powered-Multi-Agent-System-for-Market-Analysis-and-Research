@@ -1,6 +1,6 @@
 
 import React, { useState } from "react";
-import "./TechnicalAnalysis.css";
+import "./technicalanalysis.css";
 
 import {
     ResponsiveContainer,

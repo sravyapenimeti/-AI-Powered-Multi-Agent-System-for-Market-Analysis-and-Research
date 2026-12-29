@@ -1,6 +1,6 @@
 
 import React, { useEffect, useState } from "react";
-import "./UserPreferences.css";
+import "./userpreferences.css";
 
 const API_URL = import.meta.env.VITE_API_URL;
 

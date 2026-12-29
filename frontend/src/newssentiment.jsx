@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from "react";
-import "./NewsSentiment.css";
+import "./newssentiment.css";
 
 const API_URL = import.meta.env.VITE_API_URL;
 

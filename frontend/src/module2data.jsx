@@ -1,6 +1,6 @@
 
 import React, { useState } from "react";
-import "./Module2Data.css";
+import "./module2data.css";
 
 import {
   ResponsiveContainer,

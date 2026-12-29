@@ -1,6 +1,6 @@
 
 import React, { useState } from "react";
-import "./StockSearch.css";
+import "./stocksearch.css";
 
 const API_URL = import.meta.env.VITE_API_URL;
 

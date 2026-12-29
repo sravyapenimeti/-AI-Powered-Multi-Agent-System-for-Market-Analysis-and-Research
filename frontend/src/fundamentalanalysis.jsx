@@ -3,7 +3,7 @@ import {
   ResponsiveContainer, LineChart, Line, XAxis, YAxis, CartesianGrid,
   Tooltip, Legend, BarChart, Bar
 } from "recharts";
-import "./FundamentalAnalysis.css";
+import "./fundamentalanalysis.css";
 
 const API_URL = import.meta.env.VITE_API_URL;
 

@@ -1,6 +1,6 @@
 
 import React, { useEffect, useState } from "react";
-import "./Watchlist.css";
+import "./watchlist.css";
 
 const API_URL = import.meta.env.VITE_API_URL;
 
