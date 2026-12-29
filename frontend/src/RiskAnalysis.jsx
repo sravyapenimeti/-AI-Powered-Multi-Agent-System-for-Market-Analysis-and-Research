@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from "react";
 import "./RiskAnalysis.css";
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = import.meta.env.VITE_API_URL;
 
 function makePath(points, width = 700, height = 150, minOverride = null, maxOverride = null) {
   if (!Array.isArray(points) || points.length < 2) return "";

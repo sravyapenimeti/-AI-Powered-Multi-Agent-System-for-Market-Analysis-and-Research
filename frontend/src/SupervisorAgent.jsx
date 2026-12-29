@@ -2,7 +2,7 @@
 import React, { useState } from "react";
 import "./SupervisorAgent.css";
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = import.meta.env.VITE_API_URL;
 
 const workflowSteps = [
   { title: "1. Fetch", subtitle: "Market Data", icon: "▤", color: "blue" },

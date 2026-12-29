@@ -2,7 +2,7 @@
 import React, { useEffect, useState } from "react";
 import "./UserPreferences.css";
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = import.meta.env.VITE_API_URL;
 
 function UserPreferences({ token, onPreferencesLoaded }) {
   const [market, setMarket] = useState("NASDAQ");

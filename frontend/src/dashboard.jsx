@@ -9,7 +9,7 @@ import NewsSentiment from "./newssentiment";
 import RiskAnalysis from "./RiskAnalysis";
 import SupervisorAgent from "./SupervisorAgent";
 import ResearchReport from "./ResearchReport";
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = import.meta.env.VITE_API_URL;
 
 function Dashboard({ user, token, onLogout }) {
   const [activePage, setActivePage] = useState("My Watchlists");

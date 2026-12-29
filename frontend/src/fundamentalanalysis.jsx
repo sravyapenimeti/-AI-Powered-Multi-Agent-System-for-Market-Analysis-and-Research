@@ -5,7 +5,7 @@ import {
 } from "recharts";
 import "./FundamentalAnalysis.css";
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = import.meta.env.VITE_API_URL;
 
 const money = (value, currency = "USD") => {
   if (value === null || value === undefined || Number.isNaN(Number(value))) return "N/A";

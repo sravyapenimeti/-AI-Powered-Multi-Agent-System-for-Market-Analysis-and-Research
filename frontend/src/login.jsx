@@ -3,8 +3,7 @@ import React, { useState } from "react";
 import "./Login.css";
 import Dashboard from "./dashboard";
 
-const API_URL = "http://127.0.0.1:8000";
-
+const API_URL = import.meta.env.VITE_API_URL;
 function Login() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
