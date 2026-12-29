@@ -10,3 +10,4 @@ yfinance
 python-jose[cryptography]
 langgraph
 reportlab
+psycopg[binary]
