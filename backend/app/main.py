@@ -57,7 +57,7 @@ technical_agent = TechnicalAnalysisAgent()
 # Allow React frontend to communicate with FastAPI
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "https://ai-powered-multi-agent-system-for-m-two.vercel.app/", "https://ai-powered-multi-agent-system-for-m-three.vercel.app/"],
+    allow_origins=["http://localhost:5173",  "https://ai-powered-multi-agent-system-for-m-three.vercel.app/"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
