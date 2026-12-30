@@ -33,14 +33,18 @@ function Login() {
         })
       });
 
-      const data = await response.json();
+      const responseText = await response.text();
+
+      let data = {};
+
+      try {
+        data = responseText ? JSON.parse(responseText) : {};
+      } catch {
+        throw new Error("Backend returned an invalid response.");
+      }
 
       if (!response.ok) {
-        throw new Error(
-          typeof data.detail === "string"
-            ? data.detail
-            : "Login failed"
-        );
+        throw new Error(data.detail || data.message || "Login failed");
       }
 
       const accessToken = data.access_token;
